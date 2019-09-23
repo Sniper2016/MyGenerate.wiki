@@ -18,13 +18,12 @@ MyGenerateHandler.java是代码解释器的初始化handler
 # 启动脚本
 start.bat是一个执行命令
 # 约定（代码开源，这些都是可以按照自己的需求定制）
-1.模板文件必须放到work目录下，且.j结尾，解析完毕之后文件名会去掉.j
-2.代码前缀标记：<@@@@@@
-3.代码后缀标记：@@@@@@>
-4.MyGenerateHandler是自己定义的解析类，如果用到了外部类，需要将jar放入lib目录下，并且需要修改start.bat将其引入classPath
-
+1. 模板文件必须放到work目录下，且.j结尾，解析完毕之后文件名会去掉.j
+1. 代码前缀标记：<@@@@@@
+1. 代码后缀标记：@@@@@@>
+1. MyGenerateHandler是自己定义的解析类，如果用到了外部类，需要将jar放入lib目录下，并且需要修改start.bat将其引入classPath
 使用：
 文件中已经集成了一个使用通过数据库表来初始化一个javabean，通过数据库表来初始化sql语句两个demo
-1.需要自己创建数据库
-2.修改cfg.properties里面的配置
-3.修改db.properties数据库连接池配置
+1. 需要自己创建数据库
+1. 修改cfg.properties里面的配置
+1. 修改db.properties数据库连接池配置
