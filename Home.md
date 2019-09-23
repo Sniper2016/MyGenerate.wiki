@@ -1,5 +1,5 @@
 mygenerate是一个纯Java的模板服务框架，适合熟悉java开发的用户，可以自己拓展定制自己需要的模板，
-用于动态生成一些固定格式的代码，脚本等等，区别于org.apache.velocity 这些框架，velocity是使用${} #来定义变量，这就导致不能使用这个框架来生成shell脚本，为了解决这个问题，我自己开发了更易用的mygenerate。他完全采用java语法，*实现原理是将方法代码块动态生成java文件，动态编译成class文件，动态执行class文件得到结果*
+用于动态生成一些固定格式的代码，脚本等等，区别于org.apache.velocity 这些框架，velocity是使用${} #来定义变量，这就导致不能使用这个框架来生成shell脚本，为了解决这个问题，我自己开发了更易用的mygenerate。他完全采用java语法，**实现原理是将方法代码块动态生成java文件，动态编译成class文件，动态执行class文件得到结果**
 # 文件夹结构：
 * classpath：用于存放java解释器初始化handler的目录
 * lib：为框架需要的jar包，理论上只需要mygenerate.jar  其他的jar包都是运行示例需要用到的jar包。
